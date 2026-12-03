@@ -37,20 +37,21 @@
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=pranshugupta01&show_icons=true&hide_border=true&bg_color=0d1117&title_color=ffffff&text_color=8b949e&icon_color=c9d1d9&rank_icon=github"/>
+<img width="49%" src="https://github-stats-extended.vercel.app/api?username=pranshugupta01&show_icons=true&hide_border=true&bg_color=0d1117&title_color=ffffff&text_color=8b949e&icon_color=c9d1d9&rank_icon=github"/>
 
 <img width="49%" src="https://streak-stats.demolab.com?user=pranshugupta01&hide_border=true&background=0D1117&stroke=30363D&ring=C9D1D9&fire=FFFFFF&currStreakNum=FFFFFF&sideNums=C9D1D9&currStreakLabel=C9D1D9&sideLabels=8B949E&dates=8B949E"/>
 
 </div>
 
-## `03` - CONTRIBUTION MATRIX
+## `03` ── CONTRIBUTION MATRIX
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=pranshugupta01&bg_color=0d1117&color=c9d1d9&line=8b949e&point=ffffff&area=true&area_color=30363d&hide_border=true&custom_title=SYSTEM%20ACTIVITY%20LOG"/>
+<a href="https://github.com/pranshugupta01">
+<img width="100%" src="https://ghchart.rshah.org/8b949e/pranshugupta01" alt="GitHub contribution matrix"/>
+</a>
 
 </div>
-
 ## `04` - FEATURED PROCESSES
 
 ```text
@@ -66,19 +67,19 @@ PID     PROCESS          DESCRIPTION
 <div align="center">
 
 <a href="https://github.com/pranshugupta01/app-shrink">
-<img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=pranshugupta01&repo=app-shrink&bg_color=0d1117&title_color=ffffff&text_color=8b949e&icon_color=c9d1d9&hide_border=true"/>
+<img width="49%" src="https://github-stats-extended.vercel.app/api/pin/?username=pranshugupta01&repo=app-shrink&bg_color=0d1117&title_color=ffffff&text_color=8b949e&icon_color=c9d1d9&hide_border=true"/>
 </a>
 
 <a href="https://github.com/pranshugupta01/CareConnect">
-<img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=pranshugupta01&repo=CareConnect&bg_color=0d1117&title_color=ffffff&text_color=8b949e&icon_color=c9d1d9&hide_border=true"/>
+<img width="49%" src="https://github-stats-extended.vercel.app/api/pin/?username=pranshugupta01&repo=CareConnect&bg_color=0d1117&title_color=ffffff&text_color=8b949e&icon_color=c9d1d9&hide_border=true"/>
 </a>
 
 <a href="https://github.com/pranshugupta01/SecureProX">
-<img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=pranshugupta01&repo=SecureProX&bg_color=0d1117&title_color=ffffff&text_color=8b949e&icon_color=c9d1d9&hide_border=true"/>
+<img width="49%" src="https://github-stats-extended.vercel.app/api/pin/?username=pranshugupta01&repo=SecureProX&bg_color=0d1117&title_color=ffffff&text_color=8b949e&icon_color=c9d1d9&hide_border=true"/>
 </a>
 
 <a href="https://github.com/pranshugupta01/BookWise">
-<img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=pranshugupta01&repo=BookWise&bg_color=0d1117&title_color=ffffff&text_color=8b949e&icon_color=c9d1d9&hide_border=true"/>
+<img width="49%" src="https://github-stats-extended.vercel.app/api/pin/?username=pranshugupta01&repo=BookWise&bg_color=0d1117&title_color=ffffff&text_color=8b949e&icon_color=c9d1d9&hide_border=true"/>
 </a>
 
 </div>
@@ -99,7 +100,7 @@ PID     PROCESS          DESCRIPTION
 
 <div align="center">
 
-<img width="75%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pranshugupta01&layout=compact&hide_border=true&bg_color=0d1117&title_color=ffffff&text_color=8b949e&langs_count=10"/>
+<img width="75%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=pranshugupta01&layout=compact&hide_border=true&bg_color=0d1117&title_color=ffffff&text_color=8b949e&langs_count=10"/>
 
 </div>
 
