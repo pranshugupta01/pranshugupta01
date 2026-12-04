@@ -43,7 +43,7 @@
 
 </div>
 
-## `03` ── CONTRIBUTION MATRIX
+## `03` - CONTRIBUTION MATRIX
 
 <div align="center">
 
