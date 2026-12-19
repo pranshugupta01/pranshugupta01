@@ -44,5 +44,5 @@ Clean-room micro-app compiler for bloated full-stack Node.js projects.
 #### Latest Releases
 
 <!-- RELEASES:START -->
-- [`ihatesaas v0.1.2`](https://github.com/pranshugupta01/ihatesaas/releases/tag/v0.1.2) (2026-12-19)
+- [`ihatesaas v0.1.6`](https://github.com/pranshugupta01/ihatesaas/releases/tag/v0.1.6) (2026-12-19)
 <!-- RELEASES:END -->
