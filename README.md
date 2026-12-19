@@ -120,6 +120,14 @@ PID     PROCESS          DESCRIPTION
 <img src="https://img.shields.io/badge/GITHUB-161b22?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
+<a href="https://github.com/sponsors/pranshugupta01">
+<img src="https://img.shields.io/badge/SPONSOR-161b22?style=for-the-badge&logo=githubsponsors&logoColor=EA4AAA"/>
+</a>
+
+<a href="https://buymeacoffee.com/pranshugupta">
+<img src="https://img.shields.io/badge/BUY%20ME%20A%20COFFEE-161b22?style=for-the-badge&logo=buymeacoffee&logoColor=FFDD00"/>
+</a>
+
 <br/><br/>
 
 <img src="https://komarev.com/ghpvc/?username=pranshugupta01&label=SYSTEM+VISITORS&color=30363d&style=flat-square"/>
