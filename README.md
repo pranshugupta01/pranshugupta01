@@ -36,9 +36,9 @@ Clean-room micro-app compiler for bloated full-stack Node.js projects.
 #### Latest Writing
 
 <!-- MEDIUM:START -->
+- [The Hands-On Guide to Building One Agent Harness for Any LLM](https://medium.com/ai-engineering-simplified/the-hands-on-guide-to-building-one-agent-harness-for-any-llm-c9f0559d558f)
 - [10 Seriously Underrated GitHub Repos for Game Development](https://medium.com/lets-code-future/10-seriously-underrated-github-repos-for-game-development-2c94da14f7a4)
 - [Living in a City Where Everything Arrives in 10 Minutes](https://medium.com/illumination/living-in-a-city-where-everything-arrives-in-10-minutes-621b96023113)
-- [I Blocked .env From My AI Coding Agent, and It Found My Keys Anyway](https://medium.com/lets-code-future/i-blocked-env-from-my-ai-coding-agent-and-it-found-my-keys-anyway-af28ba3dd2b5)
 <!-- MEDIUM:END -->
 
 #### Latest Releases
